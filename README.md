@@ -1,6 +1,7 @@
 # 🎅 IRMARK HOME – OPERATION JUL
 
 ### Community Edition 2026 – Home Assistant
+![Operation Jul Community Edition](operation-jul-community-forside.jpg)
 
 24 magiske julemorgener med hemmelige nisseagenter, skattejagter og interaktive missioner.
 
